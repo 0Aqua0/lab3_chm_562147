@@ -1,0 +1,4 @@
+﻿species,count,mean,median,std
+setosa,50,1.462,1.5,0.1737
+versicolor,50,4.26,4.35,0.4699
+virginica,50,5.552,5.55,0.5519
